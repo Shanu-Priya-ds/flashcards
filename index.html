@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>📚 Flashcards</h1>
+            </div>
+            <nav class="header-nav">
+                <button class="nav-btn">Home</button>
+                <button class="nav-btn">Study</button>
+                <button class="nav-btn">Settings</button>
+            </nav>
+            <div class="user-menu">
+                <button class="menu-btn">👤</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Decks</h2>
+                <button class="add-btn" title="Create new deck">+</button>
+            </div>
+            <nav class="decks-list">
+                <button class="deck-item active">
+                    <span class="deck-icon">📖</span>
+                    <span class="deck-name">Spanish Vocabulary</span>
+                    <span class="deck-count">24</span>
+                </button>
+                <button class="deck-item">
+                    <span class="deck-icon">🧮</span>
+                    <span class="deck-name">Math Formulas</span>
+                    <span class="deck-count">15</span>
+                </button>
+                <button class="deck-item">
+                    <span class="deck-icon">🔬</span>
+                    <span class="deck-name">Biology Terms</span>
+                    <span class="deck-count">32</span>
+                </button>
+                <button class="deck-item">
+                    <span class="deck-icon">🌍</span>
+                    <span class="deck-name">World Capitals</span>
+                    <span class="deck-count">195</span>
+                </button>
+                <button class="deck-item">
+                    <span class="deck-icon">💻</span>
+                    <span class="deck-name">Programming</span>
+                    <span class="deck-count">48</span>
+                </button>
+            </nav>
+            <div class="sidebar-resize-handle"></div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Toolbar -->
+            <div class="toolbar">
+                <h2 class="deck-title">Spanish Vocabulary</h2>
+                <div class="toolbar-actions">
+                    <div class="search-wrapper">
+                        <input type="search" class="search-input" placeholder="Search cards...">
+                    </div>
+                    <button class="btn btn-primary">Study Mode</button>
+                </div>
+            </div>
+
+            <!-- Cards Grid -->
+            <section class="cards-section" id="cards-section">
+                <div class="cards-grid">
+                    <!-- Cards will be rendered dynamically here -->
+
+                    <!-- New Card Button -->
+                    <button class="card card-new">
+                        <span class="new-card-text">+ Add Card</span>
+                    </button>
+                </div>
+
+                <!-- Empty State (Hidden by default) -->
+                <div class="empty-state" style="display: none;">
+                    <div class="empty-icon">📭</div>
+                    <h3>No cards yet</h3>
+                    <p>Create your first card to get started</p>
+                    <button class="btn btn-primary">Add Card</button>
+                </div>
+            </section>
+
+            <!-- Study Mode View -->
+            <section class="study-mode" id="study-mode" style="display: none;">
+                <div class="study-header">
+                    <button class="study-exit-btn" id="study-exit-btn">← Exit Study</button>
+                    <div class="study-progress">
+                        <span id="card-counter">1 / 6</span>
+                    </div>
+                </div>
+
+                <div class="study-container">
+                    <div class="study-card" id="study-card">
+                        <div class="study-card-inner" id="study-card-inner">
+                            <div class="study-card-front" id="study-card-front">
+                                <!-- Content rendered dynamically -->
+                            </div>
+                            <div class="study-card-back" id="study-card-back">
+                                <!-- Content rendered dynamically -->
+                            </div>
+                        </div>
+                        <p class="study-card-hint">Click to flip • <span id="flip-hint">Space</span> to flip • <span id="nav-hint">← → </span>to navigate • <span id="exit-hint">Esc</span> to exit</p>
+                    </div>
+
+                    <div class="study-navigation">
+                        <button class="study-nav-btn" id="study-prev-btn">← Previous</button>
+                        <button class="study-nav-btn" id="study-next-btn">Next →</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Flashcards App. Created with ❤️</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="storage.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
