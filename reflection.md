@@ -11,3 +11,5 @@ Cards edit and delte button were invisbible due to the CSS property opacity whic
 Added aria-lable for all the button fields added via HTML page.
 
 ## What prompt changes improved AI output.
+Used the word modern in my prompt while createing skeleton for the app, which gave me a very good UI.
+Specified the exact issue when fixing a bug, which corrected the issue.

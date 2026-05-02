@@ -85,10 +85,10 @@ class AccessibleModal {
 
         this.overlay = overlay;
         this.modal = modal;
-        this.setupEventListeners();
+        this.setupModalEventListeners();
     }
 
-    setupEventListeners() {
+    setupModalEventListeners() {
         // Get button elements
         const closeBtn = this.modal.querySelector('.modal-close-btn');
         const cancelBtn = this.modal.querySelector('.modal-cancel-btn');
